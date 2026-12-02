@@ -10,7 +10,10 @@ wheels/
 .venv/
 
 # Data
-data/
+data/*
+!data/processed/
+data/processed/*
+!data/processed/*.parquet
 *.csv
 
 # Jupyter
