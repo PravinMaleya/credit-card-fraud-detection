@@ -1,0 +1,11 @@
+{
+    "model": "CatBoostClassifier",
+    "iterations": 500,
+    "depth": 6,
+    "learning_rate": 0.05,
+    "decision_threshold": 0.25,
+    "validation_pr_auc": 0.5120939505,
+    "validation_roc_auc": 0.9437814561,
+    "positive_class": 1,
+    "prediction_output": "fraud risk score"
+}

@@ -5,12 +5,15 @@ description = "An end-to-end credit card fraud detection system using statistica
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
+    "catboost>=1.2.10",
+    "joblib>=1.6.0",
     "matplotlib>=3.11.2",
     "pandas>=3.1.1",
     "pyarrow>=26.0.1",
     "scikit-learn>=1.9.1",
     "seaborn>=0.13.2",
     "statsmodels>=0.15.0",
+    "xgboost>=3.4.1",
 ]
 
 [build-system]
